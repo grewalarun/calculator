@@ -11,7 +11,7 @@ const Card = styled.div`
 `;
 
 const Amount = styled.div`
-  font-size: 80px;
+  font-size: 60px;
   font-weight: bold;
   color: ${({ theme }) => theme.colors.heading};
 `;
