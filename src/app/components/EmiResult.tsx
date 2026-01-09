@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import EmiDoughnutChart from "./Doughnutchart";
+import EmiDoughnutChart from "./DoughnutChart";
 
 const Card = styled.div`
   margin-top: 24px;
